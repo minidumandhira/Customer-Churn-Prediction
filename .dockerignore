@@ -1,0 +1,30 @@
+# Ignore git files
+.git
+.gitignore
+
+# Ignore python caches and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local virtual environments
+.venv/
+venv/
+env/
+
+# Ignore Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# Ignore local data and model binary files during build
+# (Commented out to allow copy of models and raw data for self-contained image)
+# data/raw/*
+# !data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# models/*
+# !models/.gitkeep
+
+# Ignore IDE settings
+.vscode/
+.idea/
